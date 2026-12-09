@@ -1,0 +1,203 @@
+2026-12-09T14:28:23.334433Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:28:23.334460Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:28:23.349501Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:28:25.117930Z DEBUG backstitch_rust_core::interop::godot_project: 860: ** GodotProjectPlugin: enter_tree
+2026-12-09T14:28:27.500578Z  INFO backstitch_rust_core::project::project_base: 344: Creating with mode: AutoLoaded
+2026-12-09T14:28:27.500637Z  INFO backstitch_rust_core::project::project_base: 148: Using project override for server url: "alpha.backstitch.dev:8085"
+2026-12-09T14:28:27.500707Z  INFO backstitch_rust_core::project::project_base: 386: Starting GodotProject with metadata doc id: Some(4BmWCdi3CJ5c4cqzN8xJXcHwRUhn)
+2026-12-09T14:28:27.500721Z DEBUG backstitch_rust_core::project::project_base: 398: Attempting to create driver...
+2026-12-09T14:28:27.500818Z DEBUG backstitch_rust_core::project::project_base: 403: Creating driver...
+2026-12-09T14:28:27.501700Z  INFO samod_core::loader: 123: no storage ID found, generating a new one
+2026-12-09T14:28:27.505376Z  INFO fjall::db: 810: Creating database at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin
+2026-12-09T14:28:27.617100Z  INFO lsm_tree::tree::ingest: 268: Finished ingestion writer
+2026-12-09T14:28:27.651883Z  INFO lsm_tree::tree::ingest: 268: Finished ingestion writer
+2026-12-09T14:28:27.667561Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:28:27.667600Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:28:27.667881Z  INFO backstitch_rust_core::project::driver: 195: Starting server connection with url Url { scheme: "tcp", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("alpha.backstitch.dev")), port: Some(8085), path: "", query: None, fragment: None }
+2026-12-09T14:28:30.550996Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:30.551494Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}:handle_event{local_peer_id=peer-16054025837219743590}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:30.711568Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 1 })
+2026-12-09T14:28:33.544359Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:33.544410Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}:handle_event{local_peer_id=peer-16054025837219743590}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:33.753082Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 2 })
+2026-12-09T14:28:36.598374Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:36.598549Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}:handle_event{local_peer_id=peer-16054025837219743590}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:28:36.998741Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 3 })
+2026-12-09T14:28:36.998791Z ERROR backstitch_rust_core::project::driver: 228: Couldn't find the metadata doc handle locally, and the server couldn't connect!
+2026-12-09T14:28:36.998831Z  INFO handle_event{local_peer_id=peer-16054025837219743590}: samod_core::actors::hub::state: 411: stopping hub event loop
+2026-12-09T14:28:36.998901Z  WARN samod_core::actors::document::document_actor: 122: ignoring message on stopped document actor actor_id=actor:0
+2026-12-09T14:28:36.999121Z ERROR backstitch_rust_core::interop::godot_project: 667: Error autostarting DocumentIdNotFound
+2026-12-09T14:28:39.866415Z  WARN io_loop{local_peer_id=PeerId("peer-16054025837219743590")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:31:01.478851Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:31:01.478876Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:31:01.485482Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:31:01.654582Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:31:01.654856Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:31:58.120916Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:31:58.120928Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:31:58.127498Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:38:11.163300Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:38:11.163317Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:38:11.169260Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:38:21.416477Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:38:21.416653Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:38:45.457339Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:38:45.457355Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:38:45.463987Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:38:50.842891Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:38:50.843063Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:39:06.340752Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:39:06.340766Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:39:06.347293Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:39:22.789735Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:39:22.790043Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:41:26.946860Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:41:26.946877Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:41:26.953284Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:41:40.613508Z DEBUG backstitch_rust_core::interop::godot_project: 906: ** GodotProjectPlugin: exit_tree
+2026-12-09T14:41:41.406283Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:41:41.406541Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:41:47.329819Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:41:47.329842Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:41:47.335802Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:41:48.887853Z DEBUG backstitch_rust_core::interop::godot_project: 860: ** GodotProjectPlugin: enter_tree
+2026-12-09T14:41:50.228233Z  INFO backstitch_rust_core::project::project_base: 344: Creating with mode: AutoLoaded
+2026-12-09T14:41:50.228274Z  INFO backstitch_rust_core::project::project_base: 148: Using project override for server url: "alpha.backstitch.dev:8085"
+2026-12-09T14:41:50.228331Z  INFO backstitch_rust_core::project::project_base: 386: Starting GodotProject with metadata doc id: Some(4BmWCdi3CJ5c4cqzN8xJXcHwRUhn)
+2026-12-09T14:41:50.228345Z DEBUG backstitch_rust_core::project::project_base: 398: Attempting to create driver...
+2026-12-09T14:41:50.228428Z DEBUG backstitch_rust_core::project::project_base: 403: Creating driver...
+2026-12-09T14:41:50.230034Z  INFO fjall::db: 571: Recovering database at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin
+2026-12-09T14:41:50.231241Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0
+2026-12-09T14:41:50.231382Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0\v3
+2026-12-09T14:41:50.234568Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1
+2026-12-09T14:41:50.234677Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1\v0
+2026-12-09T14:41:50.235858Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2
+2026-12-09T14:41:50.235971Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2\v0
+2026-12-09T14:41:50.240968Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:41:50.241001Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:41:50.241265Z  INFO backstitch_rust_core::project::driver: 195: Starting server connection with url Url { scheme: "tcp", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("alpha.backstitch.dev")), port: Some(8085), path: "", query: None, fragment: None }
+2026-12-09T14:41:53.137419Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:53.137857Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}:handle_event{local_peer_id=peer-11867336211822849812}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:53.284460Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 1 })
+2026-12-09T14:41:56.135388Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:56.135437Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}:handle_event{local_peer_id=peer-11867336211822849812}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:56.330752Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 2 })
+2026-12-09T14:41:59.164507Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:59.164558Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}:handle_event{local_peer_id=peer-11867336211822849812}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:41:59.576029Z ERROR backstitch_rust_core::project::driver: 228: Couldn't find the metadata doc handle locally, and the server couldn't connect!
+2026-12-09T14:41:59.576063Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 3 })
+2026-12-09T14:41:59.576100Z  INFO handle_event{local_peer_id=peer-11867336211822849812}: samod_core::actors::hub::state: 411: stopping hub event loop
+2026-12-09T14:41:59.576144Z  WARN samod_core::actors::document::document_actor: 122: ignoring message on stopped document actor actor_id=actor:0
+2026-12-09T14:41:59.576261Z ERROR backstitch_rust_core::interop::godot_project: 667: Error autostarting DocumentIdNotFound
+2026-12-09T14:42:02.287436Z DEBUG backstitch_rust_core::interop::godot_project: 906: ** GodotProjectPlugin: exit_tree
+2026-12-09T14:42:02.416583Z  WARN io_loop{local_peer_id=PeerId("peer-11867336211822849812")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:02.938773Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:42:02.938962Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:42:08.228527Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:42:08.228552Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:42:08.234563Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:42:09.819111Z DEBUG backstitch_rust_core::interop::godot_project: 860: ** GodotProjectPlugin: enter_tree
+2026-12-09T14:42:11.139968Z  INFO backstitch_rust_core::project::project_base: 344: Creating with mode: AutoLoaded
+2026-12-09T14:42:11.140053Z  INFO backstitch_rust_core::project::project_base: 148: Using project override for server url: "alpha.backstitch.dev:8085"
+2026-12-09T14:42:11.140119Z  INFO backstitch_rust_core::project::project_base: 386: Starting GodotProject with metadata doc id: Some(4BmWCdi3CJ5c4cqzN8xJXcHwRUhn)
+2026-12-09T14:42:11.140132Z DEBUG backstitch_rust_core::project::project_base: 398: Attempting to create driver...
+2026-12-09T14:42:11.140213Z DEBUG backstitch_rust_core::project::project_base: 403: Creating driver...
+2026-12-09T14:42:11.142037Z  INFO fjall::db: 571: Recovering database at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin
+2026-12-09T14:42:11.144200Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0
+2026-12-09T14:42:11.144375Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0\v3
+2026-12-09T14:42:11.146630Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1
+2026-12-09T14:42:11.146735Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1\v0
+2026-12-09T14:42:11.147886Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2
+2026-12-09T14:42:11.147984Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2\v0
+2026-12-09T14:42:11.150704Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:42:11.150734Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:42:11.150991Z  INFO backstitch_rust_core::project::driver: 195: Starting server connection with url Url { scheme: "tcp", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("alpha.backstitch.dev")), port: Some(8085), path: "", query: None, fragment: None }
+2026-12-09T14:42:14.004742Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:14.005209Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}:handle_event{local_peer_id=peer-8289034468300303156}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:14.091238Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 1 })
+2026-12-09T14:42:16.926921Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:16.926973Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}:handle_event{local_peer_id=peer-8289034468300303156}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:17.139060Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 2 })
+2026-12-09T14:42:19.970358Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:19.970410Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}:handle_event{local_peer_id=peer-8289034468300303156}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:42:20.284257Z ERROR backstitch_rust_core::project::driver: 228: Couldn't find the metadata doc handle locally, and the server couldn't connect!
+2026-12-09T14:42:20.284277Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 3 })
+2026-12-09T14:42:20.284343Z  INFO handle_event{local_peer_id=peer-8289034468300303156}: samod_core::actors::hub::state: 411: stopping hub event loop
+2026-12-09T14:42:20.284431Z  WARN samod_core::actors::document::document_actor: 122: ignoring message on stopped document actor actor_id=actor:0
+2026-12-09T14:42:20.284613Z ERROR backstitch_rust_core::interop::godot_project: 667: Error autostarting DocumentIdNotFound
+2026-12-09T14:42:23.143121Z  WARN io_loop{local_peer_id=PeerId("peer-8289034468300303156")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:24.432673Z DEBUG backstitch_rust_core::interop::godot_project: 906: ** GodotProjectPlugin: exit_tree
+2026-12-09T14:45:25.151583Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:45:25.151780Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:45:26.383316Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:45:26.383340Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:45:26.389201Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:45:27.968294Z DEBUG backstitch_rust_core::interop::godot_project: 860: ** GodotProjectPlugin: enter_tree
+2026-12-09T14:45:29.335053Z  INFO backstitch_rust_core::project::project_base: 344: Creating with mode: AutoLoaded
+2026-12-09T14:45:29.335093Z  INFO backstitch_rust_core::project::project_base: 148: Using project override for server url: "alpha.backstitch.dev:8085"
+2026-12-09T14:45:29.335150Z  INFO backstitch_rust_core::project::project_base: 386: Starting GodotProject with metadata doc id: Some(4BmWCdi3CJ5c4cqzN8xJXcHwRUhn)
+2026-12-09T14:45:29.335164Z DEBUG backstitch_rust_core::project::project_base: 398: Attempting to create driver...
+2026-12-09T14:45:29.335263Z DEBUG backstitch_rust_core::project::project_base: 403: Creating driver...
+2026-12-09T14:45:29.337104Z  INFO fjall::db: 571: Recovering database at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin
+2026-12-09T14:45:29.338901Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0
+2026-12-09T14:45:29.339032Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\0\v3
+2026-12-09T14:45:29.341582Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1
+2026-12-09T14:45:29.341683Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\1\v0
+2026-12-09T14:45:29.342962Z  INFO lsm_tree::tree: 924: Recovering LSM-tree at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2
+2026-12-09T14:45:29.343075Z  INFO lsm_tree::version::recovery: 40: Recovering current manifest at C:\Users\kubik\OneDrive\Přílohy\Documents\games\check-out\.backstitch\index.bin\keyspaces\2\v0
+2026-12-09T14:45:29.346150Z  INFO backstitch_rust_core::project::change_ingester: 170: Can't get changes; nothing checked out!
+2026-12-09T14:45:29.346501Z  INFO backstitch_rust_core::project::driver: 195: Starting server connection with url Url { scheme: "tcp", cannot_be_a_base: false, username: "", password: None, host: Some(Domain("alpha.backstitch.dev")), port: Some(8085), path: "", query: None, fragment: None }
+2026-12-09T14:45:32.186325Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:32.186813Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}:handle_event{local_peer_id=peer-14718708392938469073}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:32.288986Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 1 })
+2026-12-09T14:45:35.141669Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:35.141738Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}:handle_event{local_peer_id=peer-14718708392938469073}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:35.331365Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 2 })
+2026-12-09T14:45:38.172385Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:38.172506Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}:handle_event{local_peer_id=peer-14718708392938469073}: samod_core::actors::hub::state: 1206: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:38.578865Z ERROR backstitch_rust_core::project::driver: 228: Couldn't find the metadata doc handle locally, and the server couldn't connect!
+2026-12-09T14:45:38.578866Z DEBUG backstitch_rust_core::project::connection: 55: Dialer event: Some(Reconnecting { attempt: 3 })
+2026-12-09T14:45:38.578916Z  INFO handle_event{local_peer_id=peer-14718708392938469073}: samod_core::actors::hub::state: 411: stopping hub event loop
+2026-12-09T14:45:38.578954Z  WARN samod_core::actors::document::document_actor: 122: ignoring message on stopped document actor actor_id=actor:0
+2026-12-09T14:45:38.579059Z ERROR backstitch_rust_core::interop::godot_project: 667: Error autostarting DocumentIdNotFound
+2026-12-09T14:45:41.430060Z  WARN io_loop{local_peer_id=PeerId("peer-14718708392938469073")}: samod::io_loop: 353: dial failed dialer_id=DialerId(0) url=tcp://alpha.backstitch.dev:8085 error=No connection could be made because the target machine actively refused it. (os error 10061)
+2026-12-09T14:45:57.028452Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:45:57.028470Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:45:57.035404Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:46:37.742219Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:46:37.742258Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:46:37.749495Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:46:58.291131Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:46:58.291148Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:46:58.296757Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T14:54:55.252023Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T14:54:55.252379Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T14:56:06.310816Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T14:56:06.310833Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T14:56:06.318810Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:03:00.019491Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T15:03:00.019777Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T15:09:15.625821Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:09:15.625838Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:09:15.631892Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:18:34.917845Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:18:34.917862Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:18:34.924266Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:19:20.826377Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T15:19:20.826609Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T15:19:47.337186Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:19:47.337205Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:19:47.343730Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:24:16.894951Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:24:16.894968Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:24:16.901618Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:24:17.988214Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T15:24:17.988380Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene
+2026-12-09T15:24:53.909958Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:24:53.909977Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:24:53.916325Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:28:05.117896Z  INFO backstitch_rust_core::helpers::tracing: 98: Tracing subscriber initialized
+2026-12-09T15:28:05.117915Z  INFO backstitch_rust_core::interop::extension: 30: ** on_level_init: Scene
+2026-12-09T15:28:05.124254Z  INFO backstitch_rust_core::interop::extension: 49: ** on_level_init: Editor
+2026-12-09T15:36:32.932251Z  INFO backstitch_rust_core::interop::extension: 55: ** on_level_deinit: Editor
+2026-12-09T15:36:32.932596Z  INFO backstitch_rust_core::interop::extension: 73: ** on_level_deinit: Scene

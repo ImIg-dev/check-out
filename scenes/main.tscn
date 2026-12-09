@@ -1171,6 +1171,39 @@ theme_override_fonts/font = ExtResource("2_0wfyh")
 theme_override_font_sizes/font_size = 70
 text = "00"
 
+[node name="barrel" type="Label" parent="." unique_id=374421157]
+layout_mode = 0
+offset_right = 201.0
+offset_bottom = 38.0
+
+[node name="claim" type="Label" parent="." unique_id=515942949]
+layout_mode = 0
+offset_left = 866.0
+offset_top = 534.0
+offset_right = 1067.0
+offset_bottom = 572.0
+
+[node name="player" type="Label" parent="." unique_id=357920783]
+layout_mode = 0
+offset_left = 856.0
+offset_top = 587.0
+offset_right = 1057.0
+offset_bottom = 625.0
+
+[node name="bot3" type="Label" parent="." unique_id=344243906]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 308.0
+offset_right = 235.0
+offset_bottom = 346.0
+
+[node name="bot4" type="Label" parent="." unique_id=1296864418]
+layout_mode = 0
+offset_left = 909.0
+offset_top = 284.0
+offset_right = 1110.0
+offset_bottom = 322.0
+
 [connection signal="button_up" from="Button" to="." method="_on_button_button_up"]
 [connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
 [connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]

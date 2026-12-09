@@ -165,6 +165,8 @@ offset_right = 471.0
 offset_bottom = -350.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 0
+mouse_behavior_recursive = 2
 texture = ExtResource("7_yt8fu")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="radio" unique_id=24593301]

@@ -192,6 +192,11 @@ func _ready() -> void:
 	bot2_barrel = [0, 0, 0, 0, 0, 0]
 	
 func _process(_delta: float) -> void:
+	$barrel.text = str(barrel)
+	$claim.text = str(claim_barrel)
+	$player.text = str(player_barrel)
+	$bot3.text = str(bot1_barrel)
+	$bot4.text = str(bot2_barrel)
 	live = 0
 	blank = 0
 	claim_live = 0
@@ -463,17 +468,24 @@ func _on_button_2_button_up() -> void: ##PASS
 			if loaded_barrel[i] == 2:
 				live += 1
 		claim_barrel = loading_claim_barrel
-		bot1_barrel = loading_claim_barrel
-		bot2_barrel = loading_claim_barrel
+		for i in 6:
+			if bot1_barrel[i] == 0:
+				bot1_barrel[i] = loading_claim_barrel[i]
+				if bot1_barrel[i] == 1:
+					bot1.blank += 1
+				elif bot1_barrel[i] == 2:
+					bot1.live += 1
+			if bot2_barrel[i] == 0:
+				bot2_barrel[i] = loading_claim_barrel[i]
+				if bot2_barrel[i] == 1:
+					bot2.blank += 1
+				elif bot2_barrel[i] == 2:
+					bot2.live += 1
 		player_blank = blank
 		player_live = live
 		player_barrel = loaded_barrel
 		claim_live += label_live_value
 		claim_blank += label_blank_value
-		bot1.blank += label_blank_value
-		bot1.live += label_live_value
-		bot2.blank += label_blank_value
-		bot2.live += label_live_value
 		for iter in label_live_value:
 			var i := 0
 			while 1==1:
@@ -731,35 +743,35 @@ func loading_bot1() -> void:
 		if shot == 1:
 			bot1.blank += 1
 	bot1.value = 0
-	var iter := 0
 	for i in barrel.size():
 		if barrel[i] == 0:
-			iter += 1
-	for shot in iter:
-		var shot_type : bool
-		if bot1.aggression < 2:
-			if randi_range(0, 1) == 0:
-				shot_type = 1
+			var shot_type : bool
+			if bot1.aggression < 2:
+				if randi_range(0, 1) == 0:
+					shot_type = 1
+				else:
+					shot_type = 0
 			else:
-				shot_type = 0
-		else:
-			if randi_range(0, 2) > 0:
-				shot_type = 1
+				if randi_range(0, 2) > 0:
+					shot_type = 1
+				else:
+					shot_type = 0
+			if randf_range(0.0, 1.0) <= bot1.deceptiveness:
+				if shot_type:
+					barrel_update(true, true, false)
+				else:
+					barrel_update(false, true, false)
 			else:
-				shot_type = 0
-		if randf_range(0.0, 1.0) <= bot1.deceptiveness:
-			if shot_type:
-				barrel_update(true, true, false)
-			else:
-				barrel_update(false, true, false)
-		else:
-			if not shot_type:
-				barrel_update(true, false, false)
-			else:
-				barrel_update(false, false, false)
-		load_sfx.play()
-		timer.start(0.1)
-		await timer.timeout
+				if not shot_type:
+					barrel_update(true, false, false)
+				else:
+					barrel_update(false, false, false)
+			load_sfx.play()
+			timer.start(0.1)
+			await timer.timeout
+	bot1_barrel = barrel.duplicate(true)
+	bot1.live = live
+	bot1.blank = blank
 	timer.start(0.3)
 	await timer.timeout
 	_pass()
@@ -777,35 +789,36 @@ func loading_bot2() -> void:
 	for shot in blank:
 		bot2.blank += 1
 	bot2.value = 0
-	var iter := 0
+	bot2_barrel = barrel.duplicate(true)
 	for i in barrel.size():
 		if barrel[i] == 0:
-			iter += 1
-	for shot in iter:
-		var shot_type : bool
-		if bot2.aggression < 2:
-			if randi_range(0, 1) == 0:
-				shot_type = 1
+			var shot_type : bool
+			if bot2.aggression < 2:
+				if randi_range(0, 1) == 0:
+					shot_type = 1
+				else:
+					shot_type = 0
 			else:
-				shot_type = 0
-		else:
-			if randi_range(0, 2) > 0:
-				shot_type = 1
+				if randi_range(0, 2) > 0:
+					shot_type = 1
+				else:
+					shot_type = 0
+			if randf_range(0.0, 1.0) <= bot2.deceptiveness:
+				if shot_type:
+					barrel_update(true, false, true)
+				else:
+					barrel_update(false, false, true)
 			else:
-				shot_type = 0
-		if randf_range(0.0, 1.0) <= bot2.deceptiveness:
-			if shot_type:
-				barrel_update(true, false, true)
-			else:
-				barrel_update(false, false, true)
-		else:
-			if not shot_type:
-				barrel_update(true, false, false)
-			else:
-				barrel_update(false, false, false)
-		load_sfx.play()
-		timer.start(0.1)
-		await timer.timeout
+				if not shot_type:
+					barrel_update(true, false, false)
+				else:
+					barrel_update(false, false, false)
+			load_sfx.play()
+			timer.start(0.1)
+			await timer.timeout
+	bot2_barrel = barrel.duplicate(true)
+	bot2.live = live
+	bot2.blank = blank
 	timer.start(0.3)
 	await timer.timeout
 	_pass()
@@ -1187,17 +1200,28 @@ func shoot_sky_bot2() -> void:
 func barrel_update(shot : bool, lie_bot1 : bool, lie_bot2 : bool) -> void:
 	if shot:
 		var i := 0
-		while 1==1:
-			if i >= 6:
-				break
+		while i < 6:
 			if barrel[i] == 0:
 				barrel[i] = 2
+				if lie_bot1 or lie_bot2:
+					claim_barrel[i] = 1
+					player_barrel[i] = 1
+				else:
+					claim_barrel[i] = 2
+					player_barrel[i] = 2
+				if lie_bot1:
+					bot2_barrel[i] = 1
+				else:
+					bot2_barrel[i] = 2
+				if lie_bot2:
+					bot1_barrel[i] = 1
+				else:
+					bot1_barrel[i] = 2
 				break
 			i += 1
 		i = 0
-		while 1==1:
-			if i >= 6:
-				break
+		return
+		while i < 6:
 			if claim_barrel[i] == 0:
 				if lie_bot1 or lie_bot2:
 					claim_barrel[i] = 1
@@ -1231,14 +1255,27 @@ func barrel_update(shot : bool, lie_bot1 : bool, lie_bot2 : bool) -> void:
 			i += 1
 	elif not shot:
 		var i := 0
-		while 1==1:
-			if i >= 6:
-				break
+		while i < 6:
 			if barrel[i] == 0:
 				barrel[i] = 1
+				if lie_bot1 or lie_bot2:
+					claim_barrel[i] = 2
+					player_barrel[i] = 2
+				else:
+					claim_barrel[i] = 1
+					player_barrel[i] = 1
+				if lie_bot1:
+					bot2_barrel[i] = 2
+				else:
+					bot2_barrel[i] = 1
+				if lie_bot2:
+					bot1_barrel[i] = 2
+				else:
+					bot1_barrel[i] = 1
 				break
 			i += 1
 		i = 0
+		return
 		while 1==1:
 			if i >= 6:
 				break
